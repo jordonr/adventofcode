@@ -17,4 +17,4 @@ This is my repo for going through the Advent of Code.
 | [2023](https://github.com/jordonr/adventofcode/tree/master/2023) |  17   | Swift |
 | [2024](https://github.com/jordonr/adventofcode/tree/master/2024) |  14   | Swift |
 | [2025](https://github.com/jordonr/adventofcode/tree/master/2025) |  14   | Haxe, Swift |
-| [2025](https://github.com/jordonr/adventofcode/tree/master/2026) |   1   | Swift |
+| [2026](https://github.com/jordonr/adventofcode/tree/master/2026) |   2   | Swift |

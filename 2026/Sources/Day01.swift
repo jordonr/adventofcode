@@ -16,12 +16,6 @@ public class Day01: NSObject {
             .components(separatedBy: .newlines)
         _counter = [:]
 
-        super.init()
-    }
-
-    func partOne() {
-        var total: Int = 1
-
         for line: String in _inputData {
             if _counter.keys.contains(line) {
                 _counter[line]! += 1
@@ -30,6 +24,11 @@ public class Day01: NSObject {
             }
         }
 
+        super.init()
+    }
+
+    func partOne() {
+        var total: Int = 1
         let sortedCounter = _counter.sorted { $0.value > $1.value }.prefix(3)
 
         for element in sortedCounter {
@@ -37,5 +36,17 @@ public class Day01: NSObject {
         }
 
         print("Day 01, Part 1: \(total)")
+    }
+
+    func partTwo() {
+        var total: Int = 1
+        let sortedCounter = _counter.sorted { $0.value < $1.value }.prefix(3)
+
+        for element in sortedCounter {
+            total = total * Int(element.key)!
+        }
+
+        print("Day 01, Part 2: \(total)")
+        
     }
 }

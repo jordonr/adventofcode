@@ -1,12 +1,12 @@
-# Advent of Code 2025 - Solutions in Haxe and Swift?!? 
+# Advent of Code 2026 - Solutions in Swift
 
-This is my repo for going through the 2025 Advent of Code.
+This is my repo for going through the 2026 Advent of Code.
 
 ## Status
 
 |  Day   | Stars |   File   |
 | :----: | :---: | :------: |
-| Day 01 |  * | Day01.swift  |  
+| Day 01 |  ** | Day01.swift  |  
 | Day 02 |  |   |  
 | Day 03 |  |   |  
 | Day 04 |  |   |  
