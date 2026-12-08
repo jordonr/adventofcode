@@ -6,8 +6,8 @@ This is my repo for going through the 2026 Advent of Code.
 
 |  Day   | Stars |   File   |
 | :----: | :---: | :------: |
-| Day 01 |  ** | Day01.swift  |  
-| Day 02 |  |   |  
+| Day 01 |  ** | Day01.swift |  
+| Day 02 |  ** | Day02.swift |  
 | Day 03 |  |   |  
 | Day 04 |  |   |  
 | Day 05 |  |   |  
