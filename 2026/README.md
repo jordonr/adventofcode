@@ -8,7 +8,7 @@ This is my repo for going through the 2026 Advent of Code.
 | :----: | :---: | :------: |
 | Day 01 |  ** | Day01.swift |  
 | Day 02 |  ** | Day02.swift |  
-| Day 03 |  |   |  
+| Day 03 |  * | Day03.swift |  
 | Day 04 |  |   |  
 | Day 05 |  |   |  
 | Day 06 |  |   |  
