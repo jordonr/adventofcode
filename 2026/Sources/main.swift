@@ -4,4 +4,4 @@
 let day = Day03()
 
 day.partOne()
-// day.partTwo()
+day.partTwo()
